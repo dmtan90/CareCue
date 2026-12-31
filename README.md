@@ -1,0 +1,22 @@
+# CareCue — Emotion in Motion (Hackster.io × Renesas × Arduino)
+
+A standalone, empathetic **28-dose weekly medication companion** powered by the **Arduino UNO R4 WiFi** (Renesas RA4M1), designed for older adults and people living with memory loss (dementia).
+
+- **Contest:** [Emotion in Motion](https://www.hackster.io/contests/emotion-in-motion)
+- **Key Deadlines:**
+  - Hardware application: **Jan 10, 2027 at 11:59 PM PT** (Jan 11, 2027 at 14:59 ICT)
+  - Final submission: **Jun 27, 2027 at 11:59 PM PDT** (Jun 28, 2027 at 13:59 ICT)
+
+## Core Design Highlights
+- **28 weekly doses** (Morning, Noon, Afternoon, Evening × 7 days) in a **29-slot 2D laser-cut carousel** (28 dose slots + 1 sealed `Home` slot, no 3D printer required)
+- **Caregiver Web UI** hosted on the onboard ESP32-S3 to configure exact per-slot times and view intake logs
+- **Zero-effort senior UX:** pick up the dispensed medication — no buttons, menus, or smartphone needed
+- **Emotion in Motion:** built-in **12×8 LED matrix** expressions + **DFPlayer Mini** pre-recorded family voice reminders + smooth stepper easing
+- **Offline-first & remote peace of mind:** DS3231 RTC backup + Telegram caregiver alerts on missed doses
+- **Optional wearable layer:** integrates with an existing long-battery smartband (e.g., **Xiaomi Smart Band 9 Pro**, 15–21 days battery) via a stationary home notification bridge
+
+## Repository Files
+- [`HARDWARE_APPLICATION.md`](./HARDWARE_APPLICATION.md) — Complete English answers matching every field of the *Apply for hardware* form.
+- [`HACKSTER_DRAFT_PROJECT.md`](./HACKSTER_DRAFT_PROJECT.md) — Copy-paste starter content (Basics, BOM, Story) for Hackster.io's *Create Project* page.
+- [`LOCAL_SESSION_TASK.md`](./LOCAL_SESSION_TASK.md) — Step-by-step handoff instructions for a local browser session to create the Hackster draft and complete the hardware application.
+- [`LICENSE`](./LICENSE) — Repository license.
