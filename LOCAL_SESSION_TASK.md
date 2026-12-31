@@ -24,6 +24,7 @@
    - **Project Name:** `CareCue: A Compassionate, Zero-Effort Medication Companion for Seniors with Memory Loss`
    - **Elevator Pitch (short description):** Copy from Section 1 (`The Basics`).
    - **Cover Image:** Upload [`assets/carecue_cover.jpg`](./assets/carecue_cover.jpg) (concept render of the laser-cut CareCue enclosure).
+   - **Schematics (optional during draft, great bonus):** Upload [`assets/carecue_schematic.png`](./assets/carecue_schematic.png) (and reference [`SCHEMATICS.md`](./SCHEMATICS.md)).
    - **Tags:** `arduino`, `uno r4 wifi`, `renesas`, `robotics`, `assistive tech`, `elderly care`, `health`, `iot`
    - **Things / BOM (CRITICAL):** Add **`Arduino UNO R4 WiFi`** **first** under *Hardware components*, then add the remaining core components (28BYJ-48 + ULN2003, DS3231 RTC, VL53L0X/IR sensor, Hall-effect sensor, DFPlayer Mini, microSD card, 3W speaker, 3 mm laser-cut acrylic/MDF, 5V 2A PSU, jumper wires/standoffs, and optional Xiaomi Smart Band 9 Pro).
    - **Software apps & online services:** Add Arduino IDE 2.x, CareCue Web UI, Telegram Bot API, Fritzing, Inkscape/CAD.
