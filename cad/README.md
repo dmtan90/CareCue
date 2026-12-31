@@ -2,6 +2,8 @@
 
 Designed for **3 mm Clear Acrylic** (`Sheet 1/2`) + **3 mm MDF / Plywood** (`Sheet 2/2`) + **0.8–1.0 mm clear PET/PVC strips** for the cylindrical drum walls — **no 3D printer required**, scaled **1:1 in millimeters**.
 
+> **Step-by-step assembly animation (20s HD MP4):** [`../assets/carecue_assembly_animation.mp4`](../assets/carecue_assembly_animation.mp4)
+
 ## Sheet 1/2 — 29-Slot Circular Carousel, Fixed Drop Plate & Hinged Lid (3 mm Clear Acrylic)
 
 ![CareCue Sheet 1/2 — Carousel & Lid](./carecue_sheet1_preview.png)
