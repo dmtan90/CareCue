@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800mm" height="560mm" viewBox="0 0 800 560">
+<polygon points="30.00,56.00 62.86,56.00 62.86,53.00 95.71,53.00 95.71,56.00 128.57,56.00 128.57,53.00 161.43,53.00 161.43,56.00 194.29,56.00 194.29,53.00 227.14,53.00 227.14,56.00 260.00,56.00 260.00,84.89 263.00,84.89 263.00,113.78 260.00,113.78 260.00,142.67 263.00,142.67 263.00,171.56 260.00,171.56 260.00,200.44 263.00,200.44 263.00,229.33 260.00,229.33 260.00,258.22 263.00,258.22 263.00,287.11 260.00,287.11 260.00,316.00 227.14,316.00 227.14,319.00 194.29,319.00 194.29,316.00 161.43,316.00 161.43,319.00 128.57,319.00 128.57,316.00 95.71,316.00 95.71,319.00 62.86,319.00 62.86,316.00 30.00,316.00 30.00,287.11 27.00,287.11 27.00,258.22 30.00,258.22 30.00,229.33 27.00,229.33 27.00,200.44 30.00,200.44 30.00,171.56 27.00,171.56 27.00,142.67 30.00,142.67 30.00,113.78 27.00,113.78 27.00,84.89 30.00,84.89" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="70.00" cy="116.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="110.00" cy="116.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="190.00" cy="116.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="220.00" cy="116.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="75.00" cy="241.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="115.00" cy="241.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<text x="145.00" y="331.00" font-family="Inter, Arial, sans-serif" font-size="5.6" font-weight="600" fill="#0f172a" text-anchor="middle">1. BOTTOM BASE PLATE (230×260 mm, ×1)</text>
+<text x="145.00" y="339.00" font-family="Inter, Arial, sans-serif" font-size="4.5" font-weight="600" fill="#0f172a" text-anchor="middle">Mounts ULN2003, DS3231, PAM8403 &amp; 5V rail</text>
+<polygon points="290.00,56.00 322.86,56.00 322.86,53.00 355.71,53.00 355.71,56.00 388.57,56.00 388.57,53.00 421.43,53.00 421.43,56.00 454.29,56.00 454.29,53.00 487.14,53.00 487.14,56.00 520.00,56.00 520.00,84.89 523.00,84.89 523.00,113.78 520.00,113.78 520.00,142.67 523.00,142.67 523.00,171.56 520.00,171.56 520.00,200.44 523.00,200.44 523.00,229.33 520.00,229.33 520.00,258.22 523.00,258.22 523.00,287.11 520.00,287.11 520.00,316.00 487.14,316.00 487.14,319.00 454.29,319.00 454.29,316.00 421.43,316.00 421.43,319.00 388.57,319.00 388.57,316.00 355.71,316.00 355.71,319.00 322.86,319.00 322.86,316.00 290.00,316.00 290.00,287.11 287.00,287.11 287.00,258.22 290.00,258.22 290.00,229.33 287.00,229.33 287.00,200.44 290.00,200.44 290.00,171.56 287.00,171.56 287.00,142.67 290.00,142.67 290.00,113.78 287.00,113.78 287.00,84.89 290.00,84.89" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="405.00" cy="178.00" r="113.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="377.00" cy="300.00" r="1.60" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="391.00" cy="300.00" r="1.60" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="419.00" cy="300.00" r="1.60" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="433.00" cy="300.00" r="1.60" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<text x="405.00" y="331.00" font-family="Inter, Arial, sans-serif" font-size="5.6" font-weight="600" fill="#0f172a" text-anchor="middle">2. TOP SURROUND PLATE (230×260 mm, ×1)</text>
+<text x="405.00" y="339.00" font-family="Inter, Arial, sans-serif" font-size="4.5" font-weight="600" fill="#0f172a" text-anchor="middle">Ø226 mm recessed opening for 29-slot Carousel</text>
+<polygon points="550.00,56.00 770.00,56.00 770.00,126.00 745.56,126.00 745.56,129.00 721.11,129.00 721.11,126.00 696.67,126.00 696.67,129.00 672.22,129.00 672.22,126.00 647.78,126.00 647.78,129.00 623.33,129.00 623.33,126.00 598.89,126.00 598.89,129.00 574.44,129.00 574.44,126.00 550.00,126.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<text x="660.00" y="138.00" font-family="Inter, Arial, sans-serif" font-size="5.6" font-weight="600" fill="#0f172a" text-anchor="middle">3. LEFT SIDE WALL (260×70 mm, ×1)</text>
+<polygon points="550.00,156.00 770.00,156.00 770.00,226.00 745.56,226.00 745.56,229.00 721.11,229.00 721.11,226.00 696.67,226.00 696.67,229.00 672.22,229.00 672.22,226.00 647.78,226.00 647.78,229.00 623.33,229.00 623.33,226.00 598.89,226.00 598.89,229.00 574.44,229.00 574.44,226.00 550.00,226.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<text x="660.00" y="238.00" font-family="Inter, Arial, sans-serif" font-size="5.6" font-weight="600" fill="#0f172a" text-anchor="middle">4. RIGHT SIDE WALL (260×70 mm, ×1)</text>
+<polygon points="550.00,256.00 770.00,256.00 770.00,326.00 738.57,326.00 738.57,329.00 707.14,329.00 707.14,326.00 675.71,326.00 675.71,329.00 644.29,329.00 644.29,326.00 612.86,326.00 612.86,329.00 581.43,329.00 581.43,326.00 550.00,326.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="582.00" cy="296.00" r="5.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<rect x="660.00" y="276.00" width="6.00" height="30.00" rx="2.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<rect x="674.00" y="276.00" width="6.00" height="30.00" rx="2.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<rect x="688.00" y="276.00" width="6.00" height="30.00" rx="2.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<rect x="702.00" y="276.00" width="6.00" height="30.00" rx="2.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<rect x="716.00" y="276.00" width="6.00" height="30.00" rx="2.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<rect x="730.00" y="276.00" width="6.00" height="30.00" rx="2.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<rect x="744.00" y="276.00" width="6.00" height="30.00" rx="2.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<text x="660.00" y="338.00" font-family="Inter, Arial, sans-serif" font-size="5.6" font-weight="600" fill="#0f172a" text-anchor="middle">5. BACK WALL (230×70 mm, ×1)</text>
+<text x="660.00" y="346.00" font-family="Inter, Arial, sans-serif" font-size="4.4" font-weight="600" fill="#0f172a" text-anchor="middle">5V 2A DC jack hole (Ø11 mm) + vent slots</text>
+<rect x="30.00" y="368.00" width="230.00" height="82.00" rx="0.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<rect x="134.00" y="384.00" width="42.00" height="30.00" rx="0.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="124.00" cy="379.00" r="1.60" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="186.00" cy="379.00" r="1.60" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="124.00" cy="419.00" r="1.60" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="186.00" cy="419.00" r="1.60" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="208.00" cy="400.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="214.00" cy="394.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="214.00" cy="400.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="214.00" cy="406.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="220.00" cy="388.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="220.00" cy="394.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="220.00" cy="400.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="220.00" cy="406.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="220.00" cy="412.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="226.00" cy="394.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="226.00" cy="400.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="226.00" cy="406.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<circle cx="232.00" cy="400.00" r="1.50" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<rect x="52.00" y="423.00" width="186.00" height="20.00" rx="0.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<text x="145.00" y="464.00" font-family="Inter, Arial, sans-serif" font-size="5.6" font-weight="600" fill="#0f172a" text-anchor="middle">6. FRONT BEZEL PANEL (230×82 mm, ×1)</text>
+<text x="145.00" y="472.00" font-family="Inter, Arial, sans-serif" font-size="4.4" font-weight="600" fill="#0f172a" text-anchor="middle">UNO R4 12×8 LED • Speaker grille • Tray window</text>
+<rect x="290.00" y="368.00" width="186.00" height="52.00" rx="0.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<text x="383.00" y="430.00" font-family="Inter, Arial, sans-serif" font-size="5.0" font-weight="600" fill="#0f172a" text-anchor="middle">7a. TRAY FLOOR (186×52 mm, ×1)</text>
+<rect x="290.00" y="444.00" width="186.00" height="24.00" rx="0.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<text x="383.00" y="478.00" font-family="Inter, Arial, sans-serif" font-size="5.0" font-weight="600" fill="#0f172a" text-anchor="middle">7b. TRAY BACKSTOP (186×24 mm, ×1)</text>
+<rect x="496.00" y="368.00" width="52.00" height="24.00" rx="0.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<rect x="496.00" y="400.00" width="52.00" height="24.00" rx="0.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<text x="522.00" y="436.00" font-family="Inter, Arial, sans-serif" font-size="4.6" font-weight="600" fill="#0f172a" text-anchor="middle">7c. SIDES (×2)</text>
+<rect x="578.00" y="368.00" width="62.00" height="52.00" rx="0.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<text x="609.00" y="430.00" font-family="Inter, Arial, sans-serif" font-size="4.6" font-weight="600" fill="#0f172a" text-anchor="middle">8a. CHUTE FLOOR</text>
+<text x="609.00" y="437.00" font-family="Inter, Arial, sans-serif" font-size="4.0" font-weight="600" fill="#0f172a" text-anchor="middle">(62×52 mm, ×1)</text>
+<polygon points="654.00,368.00 706.00,398.00 654.00,398.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<polygon points="654.00,410.00 706.00,440.00 654.00,440.00" fill="none" stroke="#dc2626" stroke-width="0.2"/>
+<text x="680.00" y="452.00" font-family="Inter, Arial, sans-serif" font-size="4.6" font-weight="600" fill="#0f172a" text-anchor="middle">8b. CHUTE SIDES (×2)</text>
+<text x="680.00" y="459.00" font-family="Inter, Arial, sans-serif" font-size="4.0" font-weight="600" fill="#0f172a" text-anchor="middle">35° ramp to tray</text>
+<rect x="290.00" y="492.00" width="480.00" height="38.00" rx="3.00" fill="none" stroke="#94a3b8" stroke-width="0.6"/>
+<text x="530.00" y="507.00" font-family="Inter, Arial, sans-serif" font-size="4.6" font-weight="600" fill="#0f172a" text-anchor="middle">ASSEMBLY: Glue Box (1, 3, 4, 5) → Mount Electronics &amp; Tray (7a–c) → Install Chute (8a–b) → Mount Bezel (6)</text>
+<text x="530.00" y="519.00" font-family="Inter, Arial, sans-serif" font-size="4.5" font-weight="600" fill="#475569" text-anchor="middle">Mount Stepper under Sheet 1 Fixed Drop Plate → Attach Top Surround (2) → Drop in Carousel + Lid (Sheet 1)</text>
+</svg>
