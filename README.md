@@ -26,4 +26,5 @@ A standalone, empathetic **28-dose weekly medication companion** powered by the 
 - [`LOCAL_SESSION_TASK.md`](./LOCAL_SESSION_TASK.md) — Step-by-step handoff instructions for a local browser session to create the Hackster draft and complete the hardware application.
 - [`assets/carecue_cover.jpg`](./assets/carecue_cover.jpg) — Concept cover image for the Hackster.io project page.
 - [`assets/carecue_schematic.png`](./assets/carecue_schematic.png) / [`.svg`](./assets/carecue_schematic.svg) — Electrical schematic diagram.
+- [`assets/carecue_demo_animation.mp4`](./assets/carecue_demo_animation.mp4) — 18s HD (1280×720, H.264) animation video illustrating 4-layer laser-cut assembly and end-to-end CareCue operation.
 - [`LICENSE`](./LICENSE) — Repository license.
