@@ -4,7 +4,7 @@
 
 ## Objective
 
-Create the required **starter project draft** for **CareCue** on **Hackster.io**, copy its URL, and fill out the **Apply for hardware** form for the **Emotion in Motion** contest (requesting 1× **Arduino UNO R4 WiFi**).
+**Autonomously create and fill in the complete starter project on Hackster.io for Q7** using [`HACKSTER_DRAFT_PROJECT.md`](./HACKSTER_DRAFT_PROJECT.md), retrieve its resulting Hackster project URL, and **automatically paste that URL into Question 7** of the **Apply for hardware** form on the **Emotion in Motion** contest page (then fill Q1–Q6 from [`HARDWARE_APPLICATION.md`](./HARDWARE_APPLICATION.md)).
 
 - **Contest page:** `https://www.hackster.io/contests/emotion-in-motion`
 - **Hardware application deadline:** **January 10, 2027 at 11:59 PM PT** (**January 11, 2027 at 14:59 ICT**)
@@ -14,11 +14,13 @@ Create the required **starter project draft** for **CareCue** on **Hackster.io**
 
 ---
 
-## Step 1 — Create the Starter Project Draft on Hackster.io
+## Step 1 — Autonomously Create & Fill the Hackster.io Project (for Q7)
 
-1. Ensure the user is logged into their Hackster.io account in the local browser.
+**Do this without asking the user to copy-paste manually:**
+
+1. Ensure the user is logged into their Hackster.io account in the local browser (if not logged in, pause once for login and then continue).
 2. Go to [Hackster.io](https://www.hackster.io/) and click **"Create Project"** (blue button in the top-right header).
-3. Fill in the project using [`HACKSTER_DRAFT_PROJECT.md`](./HACKSTER_DRAFT_PROJECT.md):
+3. Fill in **every section** of the project directly from [`HACKSTER_DRAFT_PROJECT.md`](./HACKSTER_DRAFT_PROJECT.md):
    - **Project Name:** `CareCue: A Compassionate, Zero-Effort Medication Companion for Seniors with Memory Loss`
    - **Elevator Pitch (short description):** Copy from Section 1 (`The Basics`).
    - **Tags:** `arduino`, `uno r4 wifi`, `renesas`, `robotics`, `assistive tech`, `elderly care`, `health`, `iot`
