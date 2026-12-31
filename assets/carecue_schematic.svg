@@ -18,16 +18,14 @@
   <!-- Header -->
   <rect x="20" y="20" width="1360" height="72" rx="10" fill="#0f172a"/>
   <rect x="20" y="72" width="1360" height="20" fill="#0f172a"/>
-  <text x="48" y="54" fill="#ffffff" font-size="24" font-weight="700">CareCue — Electrical Schematic &amp; Wiring Diagram</text>
-  <text x="48" y="77" fill="#94a3b8" font-size="13">Arduino UNO R4 WiFi (Renesas RA4M1 + ESP32-S3)  •  28-Dose Weekly Pill Companion (29-Slot Carousel)  •  Rev 1.0</text>
-  <rect x="1110" y="38" width="242" height="36" rx="6" fill="#0ea5e9" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1"/>
-  <text x="1231" y="61" fill="#e0f2fe" font-size="12" font-weight="600" text-anchor="middle">I²C: DS3231 (0x68) • VL53L0X (0x29)</text>
+  <text x="48" y="54" fill="#ffffff" font-size="24" font-weight="700">CareCue — Dual-MCU Electrical Schematic &amp; Wiring</text>
+  <text x="48" y="77" fill="#94a3b8" font-size="13">Arduino UNO R4 WiFi (ESP32-S3 Host + Renesas RA4M1 Real-Time IO)  •  28-Dose Carousel  •  No DFPlayer / No SD Card  •  Rev 2.0</text>
+  <rect x="1104" y="38" width="248" height="36" rx="6" fill="#0ea5e9" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1"/>
+  <text x="1228" y="61" fill="#e0f2fe" font-size="12" font-weight="600" text-anchor="middle">I²C: DS3231 (0x68) • VL53L0X (0x29)</text>
 
   <!-- POWER RAILS (BOTTOM) -->
-  <!-- 5V Rail -->
   <line x1="250" y1="775" x2="1180" y2="775" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
   <text x="258" y="766" fill="#dc2626" font-size="11.5" font-weight="700">+5V RAIL (EXT 2A)</text>
-  <!-- GND Rail -->
   <line x1="250" y1="812" x2="1180" y2="812" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
   <text x="255" y="832" fill="#1e293b" font-size="12" font-weight="700">COMMON GND RAIL</text>
 
@@ -38,7 +36,7 @@
     <rect x="52" y="751" width="198" height="12" fill="#dc2626"/>
     <text x="151" y="754" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">POWER SUPPLY</text>
     <text x="151" y="782" fill="#0f172a" font-size="15" font-weight="700" text-anchor="middle">5V DC / 2A Adapter</text>
-    <text x="151" y="803" fill="#475569" font-size="11" text-anchor="middle">Powers Stepper &amp; DFPlayer</text>
+    <text x="151" y="803" fill="#475569" font-size="11" text-anchor="middle">Powers Stepper &amp; PAM8403</text>
     <text x="151" y="820" fill="#64748b" font-size="10.5" text-anchor="middle">USB-C dev option: share GND!</text>
   </g>
   <circle cx="250" cy="775" r="5" fill="#dc2626"/>
@@ -46,75 +44,83 @@
 
   <!-- ARDUINO UNO R4 WIFI (CENTER) -->
   <g filter="url(#shadow)">
-    <rect x="500" y="255" width="320" height="415" rx="12" fill="#0e7490" stroke="#155e75" stroke-width="2.5"/>
-    <rect x="514" y="269" width="292" height="42" rx="6" fill="#083344" fill-opacity="0.45"/>
-    <text x="660" y="295" fill="#ffffff" font-size="17" font-weight="700" text-anchor="middle">ARDUINO UNO R4 WiFi</text>
-    <text x="660" y="324" fill="#cffafe" font-size="11" text-anchor="middle">Renesas RA4M1 • Arm Cortex-M4 (48 MHz)</text>
+    <rect x="492" y="218" width="336" height="456" rx="12" fill="#0e7490" stroke="#155e75" stroke-width="2.5"/>
+    <rect x="506" y="232" width="308" height="40" rx="6" fill="#083344" fill-opacity="0.45"/>
+    <text x="660" y="258" fill="#ffffff" font-size="17" font-weight="700" text-anchor="middle">ARDUINO UNO R4 WiFi</text>
+    <text x="660" y="289" fill="#cffafe" font-size="11" text-anchor="middle">Dual-MCU Single Board • TXB0108 Level Shifter</text>
+
+    <!-- ESP32-S3 Host block inside board -->
+    <rect x="538" y="302" width="216" height="72" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="646" y="322" fill="#38bdf8" font-size="10.8" font-weight="700" text-anchor="middle">ESP32-S3-MINI-1-N8 (Host)</text>
+    <text x="646" y="340" fill="#e0f2fe" font-size="9.4" text-anchor="middle">8 MB Flash (LittleFS + Dual OTA)</text>
+    <text x="646" y="357" fill="#94a3b8" font-size="9" text-anchor="middle">Web UI • Voice • NTP • Telegram</text>
+
+    <!-- Internal UART Link Arrow -->
+    <line x1="646" y1="374" x2="646" y2="399" stroke="#fbbf24" stroke-width="2.5"/>
+    <polygon points="646,404 640,394 652,394" fill="#fbbf24"/>
+    <text x="658" y="392" fill="#fde68a" font-size="9.5" font-weight="700">Internal UART + OTA</text>
 
     <!-- Built-in 12x8 LED Matrix Graphic -->
-    <rect x="572" y="346" width="176" height="118" rx="6" fill="#111827" stroke="#334155" stroke-width="1.5"/>
-    <text x="660" y="482" fill="#e0f2fe" font-size="11" font-weight="600" text-anchor="middle">Built-in 12×8 LED Matrix (Face)</text>
-    <!-- Cute smile LEDs -->
-    <!-- Eyes -->
-    <circle cx="622" cy="382" r="5" fill="#ef4444"/><circle cx="636" cy="382" r="5" fill="#ef4444"/>
-    <circle cx="684" cy="382" r="5" fill="#ef4444"/><circle cx="698" cy="382" r="5" fill="#ef4444"/>
-    <circle cx="622" cy="396" r="5" fill="#ef4444"/><circle cx="636" cy="396" r="5" fill="#ef4444"/>
-    <circle cx="684" cy="396" r="5" fill="#ef4444"/><circle cx="698" cy="396" r="5" fill="#ef4444"/>
-    <!-- Smile -->
-    <circle cx="622" cy="424" r="4.5" fill="#ef4444"/>
-    <circle cx="636" cy="436" r="4.5" fill="#ef4444"/>
-    <circle cx="652" cy="442" r="4.5" fill="#ef4444"/>
-    <circle cx="668" cy="442" r="4.5" fill="#ef4444"/>
-    <circle cx="684" cy="436" r="4.5" fill="#ef4444"/>
-    <circle cx="698" cy="424" r="4.5" fill="#ef4444"/>
-    <!-- Faint inactive grid dots -->
+    <rect x="558" y="408" width="176" height="114" rx="6" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+    <text x="646" y="540" fill="#e0f2fe" font-size="10.8" font-weight="600" text-anchor="middle">Built-in 12×8 LED Matrix (Face)</text>
+    <circle cx="608" cy="442" r="5" fill="#ef4444"/><circle cx="622" cy="442" r="5" fill="#ef4444"/>
+    <circle cx="670" cy="442" r="5" fill="#ef4444"/><circle cx="684" cy="442" r="5" fill="#ef4444"/>
+    <circle cx="608" cy="456" r="5" fill="#ef4444"/><circle cx="622" cy="456" r="5" fill="#ef4444"/>
+    <circle cx="670" cy="456" r="5" fill="#ef4444"/><circle cx="684" cy="456" r="5" fill="#ef4444"/>
+    <circle cx="608" cy="482" r="4.5" fill="#ef4444"/>
+    <circle cx="622" cy="494" r="4.5" fill="#ef4444"/>
+    <circle cx="638" cy="500" r="4.5" fill="#ef4444"/>
+    <circle cx="654" cy="500" r="4.5" fill="#ef4444"/>
+    <circle cx="670" cy="494" r="4.5" fill="#ef4444"/>
+    <circle cx="684" cy="482" r="4.5" fill="#ef4444"/>
     <g fill="#374151" opacity="0.55">
-      <circle cx="594" cy="368" r="2.5"/><circle cx="608" cy="368" r="2.5"/><circle cx="652" cy="368" r="2.5"/><circle cx="668" cy="368" r="2.5"/><circle cx="712" cy="368" r="2.5"/><circle cx="726" cy="368" r="2.5"/>
-      <circle cx="594" cy="410" r="2.5"/><circle cx="608" cy="410" r="2.5"/><circle cx="652" cy="410" r="2.5"/><circle cx="668" cy="410" r="2.5"/><circle cx="712" cy="410" r="2.5"/><circle cx="726" cy="410" r="2.5"/>
+      <circle cx="580" cy="428" r="2.5"/><circle cx="594" cy="428" r="2.5"/><circle cx="638" cy="428" r="2.5"/><circle cx="654" cy="428" r="2.5"/><circle cx="698" cy="428" r="2.5"/><circle cx="712" cy="428" r="2.5"/>
+      <circle cx="580" cy="468" r="2.5"/><circle cx="594" cy="468" r="2.5"/><circle cx="638" cy="468" r="2.5"/><circle cx="654" cy="468" r="2.5"/><circle cx="698" cy="468" r="2.5"/><circle cx="712" cy="468" r="2.5"/>
     </g>
 
-    <!-- ESP32-S3 block inside board -->
-    <rect x="548" y="592" width="224" height="58" rx="6" fill="#083344" fill-opacity="0.55" stroke="#22d3ee" stroke-width="1"/>
-    <text x="660" y="614" fill="#a5f3fc" font-size="11.5" font-weight="700" text-anchor="middle">ESP32-S3 Co-Processor (Wi-Fi)</text>
-    <text x="660" y="632" fill="#e0f2fe" font-size="10" text-anchor="middle">Web UI • NTP • Telegram • Wearable Webhook</text>
+    <!-- RA4M1 Real-Time block inside board -->
+    <rect x="538" y="556" width="216" height="58" rx="6" fill="#083344" fill-opacity="0.55" stroke="#22d3ee" stroke-width="1"/>
+    <text x="646" y="578" fill="#a5f3fc" font-size="10.6" font-weight="700" text-anchor="middle">Renesas RA4M1 (Real-Time IO)</text>
+    <text x="646" y="596" fill="#e0f2fe" font-size="9.2" text-anchor="middle">Cortex-M4 • Stepper • ToF • 12-bit DAC</text>
+
+    <!-- Small note: D0/D1 free -->
+    <text x="660" y="644" fill="#cffafe" font-size="9.8" text-anchor="middle">ESP32 Header: ESP_DOWNLOAD / GND (1st flash only; OTA after!)</text>
 
     <!-- Left Pins -->
     <g font-size="11.5" font-weight="700" fill="#ffffff">
-      <rect x="492" y="368" width="16" height="10" rx="2" fill="#fbbf24"/>
-      <text x="514" y="377">A4 (SDA)</text>
-      <rect x="492" y="400" width="16" height="10" rx="2" fill="#fbbf24"/>
-      <text x="514" y="409">A5 (SCL)</text>
-      <rect x="492" y="446" width="16" height="10" rx="2" fill="#fb923c"/>
-      <text x="514" y="455">3.3V</text>
-      <rect x="492" y="502" width="16" height="10" rx="2" fill="#ef4444"/>
-      <text x="514" y="511">5V</text>
-      <rect x="492" y="538" width="16" height="10" rx="2" fill="#1e293b"/>
-      <text x="514" y="547">GND</text>
+      <rect x="484" y="368" width="16" height="10" rx="2" fill="#fbbf24"/>
+      <text x="506" y="377">A4</text>
+      <rect x="484" y="400" width="16" height="10" rx="2" fill="#fbbf24"/>
+      <text x="506" y="409">A5</text>
+      <rect x="484" y="446" width="16" height="10" rx="2" fill="#fb923c"/>
+      <text x="506" y="455">3.3V</text>
+      <rect x="484" y="502" width="16" height="10" rx="2" fill="#ef4444"/>
+      <text x="506" y="511">5V</text>
+      <rect x="484" y="538" width="16" height="10" rx="2" fill="#1e293b"/>
+      <text x="506" y="547">GND</text>
     </g>
 
     <!-- Right Pins -->
     <g font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="end">
-      <rect x="812" y="328" width="16" height="10" rx="2" fill="#22c55e"/>
-      <text x="806" y="337">D0 (RX1)</text>
-      <rect x="812" y="360" width="16" height="10" rx="2" fill="#22c55e"/>
-      <text x="806" y="369">D1 (TX1)</text>
-      <rect x="812" y="424" width="16" height="10" rx="2" fill="#f59e0b"/>
-      <text x="806" y="433">D2 (INT)</text>
-      <rect x="812" y="502" width="16" height="10" rx="2" fill="#2dd4bf"/>
-      <text x="806" y="511">D8 (IN1)</text>
-      <rect x="812" y="528" width="16" height="10" rx="2" fill="#2dd4bf"/>
-      <text x="806" y="537">D9 (IN2)</text>
-      <rect x="812" y="554" width="16" height="10" rx="2" fill="#2dd4bf"/>
-      <text x="806" y="563">D10 (IN3)</text>
-      <rect x="812" y="580" width="16" height="10" rx="2" fill="#2dd4bf"/>
-      <text x="806" y="589">D11 (IN4)</text>
+      <rect x="820" y="328" width="16" height="10" rx="2" fill="#22c55e"/>
+      <text x="814" y="337">A0 (DAC)</text>
+      <rect x="820" y="424" width="16" height="10" rx="2" fill="#f59e0b"/>
+      <text x="814" y="433">D2 (INT)</text>
+      <rect x="820" y="502" width="16" height="10" rx="2" fill="#2dd4bf"/>
+      <text x="814" y="511">D8 (IN1)</text>
+      <rect x="820" y="528" width="16" height="10" rx="2" fill="#2dd4bf"/>
+      <text x="814" y="537">D9 (IN2)</text>
+      <rect x="820" y="554" width="16" height="10" rx="2" fill="#2dd4bf"/>
+      <text x="814" y="563">D10 (IN3)</text>
+      <rect x="820" y="580" width="16" height="10" rx="2" fill="#2dd4bf"/>
+      <text x="814" y="589">D11 (IN4)</text>
     </g>
   </g>
 
   <!-- UNO Power Connections -->
-  <polyline points="492,507 430,507 430,775" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <polyline points="484,507 430,507 430,775" fill="none" stroke="#dc2626" stroke-width="3"/>
   <circle cx="430" cy="775" r="5" fill="#dc2626"/>
-  <polyline points="492,543 406,543 406,812" fill="none" stroke="#1e293b" stroke-width="3"/>
+  <polyline points="484,543 406,543 406,812" fill="none" stroke="#1e293b" stroke-width="3"/>
   <circle cx="406" cy="812" r="5" fill="#1e293b"/>
 
   <!-- DS3231 RTC (TOP LEFT) -->
@@ -123,11 +129,9 @@
     <rect x="65" y="140" width="245" height="32" rx="7" fill="#2563eb"/>
     <rect x="65" y="159" width="245" height="13" fill="#2563eb"/>
     <text x="187" y="161" fill="#ffffff" font-size="13.5" font-weight="700" text-anchor="middle">DS3231 RTC Module</text>
-    <text x="187" y="191" fill="#334155" font-size="11" text-anchor="middle">Offline Timekeeping Backup (0x68)</text>
-    <!-- Battery icon -->
+    <text x="187" y="191" fill="#334155" font-size="11" text-anchor="middle">Fail-Safe Offline Timekeeping (0x68)</text>
     <circle cx="122" cy="248" r="28" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
     <text x="122" y="252" fill="#334155" font-size="11" font-weight="700" text-anchor="middle">CR2032</text>
-    <!-- Pins -->
     <g font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end">
       <text x="298" y="216">SDA</text>
       <text x="298" y="242">SCL</text>
@@ -148,11 +152,9 @@
     <text x="187" y="406" fill="#ffffff" font-size="13.5" font-weight="700" text-anchor="middle">VL53L0X ToF Sensor</text>
     <text x="187" y="435" fill="#334155" font-size="11" text-anchor="middle">Pickup Tray Detection (I²C 0x29)</text>
     <text x="187" y="452" fill="#64748b" font-size="10" text-anchor="middle">(Alt: IR Obstacle Sensor OUT → D3)</text>
-    <!-- Laser lens icon -->
     <rect x="92" y="476" width="52" height="44" rx="5" fill="#1e1b4b"/>
     <circle cx="109" cy="498" r="7" fill="#a78bfa"/>
     <circle cx="129" cy="498" r="5" fill="#312e81" stroke="#c4b5fd" stroke-width="1"/>
-    <!-- Pins -->
     <g font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="end">
       <text x="298" y="470">SDA</text>
       <text x="298" y="496">SCL</text>
@@ -165,14 +167,14 @@
     <circle cx="310" cy="542" r="4" fill="#1e293b"/>
   </g>
 
-  <!-- I2C Bus Wires (SDA Blue, SCL Purple) -->
+  <!-- I2C Bus Wires -->
   <polyline points="310,212 365,212 365,466 310,466" fill="none" stroke="#2563eb" stroke-width="2.5"/>
-  <polyline points="365,373 492,373" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polyline points="365,373 484,373" fill="none" stroke="#2563eb" stroke-width="2.5"/>
   <circle cx="365" cy="373" r="4.5" fill="#2563eb"/>
   <text x="380" y="366" fill="#2563eb" font-size="10.5" font-weight="700">SDA</text>
 
   <polyline points="310,238 345,238 345,492 310,492" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
-  <polyline points="345,405 492,405" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+  <polyline points="345,405 484,405" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
   <circle cx="345" cy="405" r="4.5" fill="#7c3aed"/>
   <text x="380" y="398" fill="#7c3aed" font-size="10.5" font-weight="700">SCL</text>
 
@@ -183,38 +185,33 @@
   <circle cx="406" cy="543" r="4" fill="#1e293b"/>
 
   <!-- VL53L0X Power -->
-  <polyline points="310,518 456,518 456,451 492,451" fill="none" stroke="#ea580c" stroke-width="2.2"/>
+  <polyline points="310,518 456,518 456,451 484,451" fill="none" stroke="#ea580c" stroke-width="2.2"/>
   <text x="444" y="446" fill="#ea580c" font-size="10" font-weight="700">3.3V</text>
   <polyline points="310,542 406,542" fill="none" stroke="#1e293b" stroke-width="2.2"/>
 
-  <!-- DFPLAYER MINI (TOP RIGHT) -->
+  <!-- PAM8403 AUDIO AMP (TOP RIGHT) -->
   <g filter="url(#shadow)">
-    <rect x="940" y="130" width="235" height="205" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
-    <rect x="940" y="130" width="235" height="32" rx="7" fill="#16a34a"/>
-    <rect x="940" y="149" width="235" height="13" fill="#16a34a"/>
-    <text x="1057" y="151" fill="#ffffff" font-size="13.5" font-weight="700" text-anchor="middle">DFPlayer Mini MP3</text>
-    <text x="1057" y="180" fill="#334155" font-size="10.5" text-anchor="middle">Family Voice Reminders (FAT32 SD)</text>
-
-    <!-- SD Card icon -->
-    <rect x="1028" y="196" width="58" height="40" rx="4" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2"/>
-    <text x="1057" y="220" fill="#475569" font-size="10" font-weight="700" text-anchor="middle">microSD</text>
+    <rect x="945" y="135" width="230" height="195" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+    <rect x="945" y="135" width="230" height="32" rx="7" fill="#16a34a"/>
+    <rect x="945" y="154" width="230" height="13" fill="#16a34a"/>
+    <text x="1060" y="156" fill="#ffffff" font-size="13.5" font-weight="700" text-anchor="middle">PAM8403 Audio Amp</text>
+    <text x="1060" y="185" fill="#334155" font-size="10.5" text-anchor="middle">Class-D 3W Amp (Streams from ESP32)</text>
+    <text x="1060" y="201" fill="#64748b" font-size="9.5" text-anchor="middle">No DFPlayer / No SD Card Needed!</text>
 
     <!-- Left Pins -->
     <g font-size="11.5" font-weight="700" fill="#0f172a">
-      <text x="952" y="218">TX</text>
-      <text x="952" y="250">RX</text>
-      <text x="952" y="286">VCC (5V)</text>
-      <text x="952" y="316">GND</text>
+      <text x="957" y="238">IN_L</text>
+      <text x="957" y="276">VCC (5V)</text>
+      <text x="957" y="308">GND</text>
     </g>
-    <circle cx="940" cy="214" r="4" fill="#16a34a"/>
-    <circle cx="940" cy="246" r="4" fill="#16a34a"/>
-    <circle cx="940" cy="282" r="4" fill="#dc2626"/>
-    <circle cx="940" cy="312" r="4" fill="#1e293b"/>
+    <circle cx="945" cy="234" r="4" fill="#16a34a"/>
+    <circle cx="945" cy="272" r="4" fill="#dc2626"/>
+    <circle cx="945" cy="304" r="4" fill="#1e293b"/>
 
     <!-- Right Pins -->
     <g font-size="11" font-weight="700" fill="#0f172a" text-anchor="end">
-      <text x="1163" y="236">SPK_1</text>
-      <text x="1163" y="274">SPK_2</text>
+      <text x="1163" y="236">L+</text>
+      <text x="1163" y="274">L−</text>
     </g>
     <circle cx="1175" cy="232" r="4" fill="#0f172a"/>
     <circle cx="1175" cy="270" r="4" fill="#0f172a"/>
@@ -230,27 +227,26 @@
   <line x1="1175" y1="232" x2="1225" y2="232" stroke="#334155" stroke-width="2.5"/>
   <line x1="1175" y1="270" x2="1225" y2="270" stroke="#334155" stroke-width="2.5"/>
 
-  <!-- UART Wires + 1kΩ Resistor -->
-  <polyline points="828,333 875,333 875,214 940,214" fill="none" stroke="#16a34a" stroke-width="2.5"/>
-  <polyline points="828,365 894,365 894,246 902,246" fill="none" stroke="#16a34a" stroke-width="2.5"/>
-  <!-- 1k Resistor box -->
-  <rect x="902" y="238" width="28" height="16" rx="2" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
-  <line x1="930" y1="246" x2="940" y2="246" stroke="#16a34a" stroke-width="2.5"/>
-  <text x="916" y="232" fill="#b45309" font-size="10.5" font-weight="700" text-anchor="middle">1 kΩ</text>
+  <!-- DAC A0 to PAM8403 IN_L with 1µF AC-coupling cap -->
+  <polyline points="836,333 880,333 880,234 898,234" fill="none" stroke="#16a34a" stroke-width="2.5"/>
+  <rect x="898" y="226" width="24" height="16" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+  <line x1="922" y1="234" x2="945" y2="234" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="910" y="220" fill="#15803d" font-size="10" font-weight="700" text-anchor="middle">1 µF</text>
+  <text x="862" y="324" fill="#15803d" font-size="9.5" font-weight="700" text-anchor="middle">DAC</text>
 
-  <!-- 470uF Cap across DFPlayer VCC/GND -->
-  <line x1="910" y1="282" x2="940" y2="282" stroke="#dc2626" stroke-width="2.2"/>
-  <line x1="910" y1="312" x2="940" y2="312" stroke="#1e293b" stroke-width="2.2"/>
-  <rect x="905" y="287" width="10" height="20" rx="2" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
-  <rect x="883" y="317" width="38" height="14" rx="3" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.6"/>
-  <text x="902" y="327" fill="#0369a1" font-size="9" font-weight="700" text-anchor="middle">470µF</text>
-  <!-- DFPlayer to 5V/GND rails -->
-  <polyline points="940,282 910,282 910,282" fill="none" stroke="#dc2626" stroke-width="2"/>
-  <polyline points="926,282 926,775" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4"/>
-  <circle cx="926" cy="282" r="3.5" fill="#dc2626"/>
-  <circle cx="926" cy="775" r="4.5" fill="#dc2626"/>
-  <polyline points="916,312 916,812" fill="none" stroke="#1e293b" stroke-width="2" stroke-dasharray="6,4"/>
-  <circle cx="916" cy="312" r="3.5" fill="#1e293b"/>
+  <!-- 470uF Cap across PAM8403 VCC/GND -->
+  <line x1="910" y1="272" x2="945" y2="272" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="910" y1="304" x2="945" y2="304" stroke="#1e293b" stroke-width="2.2"/>
+  <rect x="905" y="278" width="10" height="20" rx="2" fill="#bae6fd" stroke="#0284c7" stroke-width="1.2"/>
+  <rect x="883" y="310" width="38" height="14" rx="3" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.6"/>
+  <text x="902" y="320" fill="#0369a1" font-size="9" font-weight="700" text-anchor="middle">470µF</text>
+
+  <!-- PAM8403 to 5V/GND rails -->
+  <polyline points="928,272 928,775" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="928" cy="272" r="3.5" fill="#dc2626"/>
+  <circle cx="928" cy="775" r="4.5" fill="#dc2626"/>
+  <polyline points="916,304 916,812" fill="none" stroke="#1e293b" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="916" cy="304" r="3.5" fill="#1e293b"/>
   <circle cx="916" cy="812" r="4.5" fill="#1e293b"/>
 
   <!-- HALL-EFFECT SENSOR (MID RIGHT) -->
@@ -264,7 +260,7 @@
     <text x="1082" y="458" fill="#b45309" font-size="10.5" font-weight="600" text-anchor="middle">OUT → D2 (INPUT_PULLUP) • 5V • GND</text>
     <circle cx="965" cy="429" r="4" fill="#d97706"/>
   </g>
-  <line x1="828" y1="429" x2="965" y2="429" stroke="#d97706" stroke-width="2.5"/>
+  <line x1="836" y1="429" x2="965" y2="429" stroke="#d97706" stroke-width="2.5"/>
 
   <!-- ULN2003 DRIVER + 28BYJ-48 STEPPER (BOTTOM RIGHT) -->
   <g filter="url(#shadow)">
@@ -306,10 +302,10 @@
   <line x1="1165" y1="648" x2="1218" y2="648" stroke="#dc2626" stroke-width="2"/>
 
   <!-- Stepper Signal Wires D8-D11 -->
-  <polyline points="828,507 865,507 865,577 945,577" fill="none" stroke="#0d9488" stroke-width="2.4"/>
-  <polyline points="828,533 857,533 857,603 945,603" fill="none" stroke="#0d9488" stroke-width="2.4"/>
-  <polyline points="828,559 849,559 849,629 945,629" fill="none" stroke="#0d9488" stroke-width="2.4"/>
-  <polyline points="828,585 841,585 841,655 945,655" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+  <polyline points="836,507 865,507 865,577 945,577" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+  <polyline points="836,533 857,533 857,603 945,603" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+  <polyline points="836,559 849,559 849,629 945,629" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+  <polyline points="836,585 841,585 841,655 945,655" fill="none" stroke="#0d9488" stroke-width="2.4"/>
 
   <!-- ULN2003 Power to Rails -->
   <line x1="1055" y1="715" x2="1055" y2="775" stroke="#dc2626" stroke-width="3"/>
@@ -317,7 +313,7 @@
   <line x1="1085" y1="715" x2="1085" y2="812" stroke="#1e293b" stroke-width="3"/>
   <circle cx="1085" cy="812" r="5" fill="#1e293b"/>
 
-  <!-- LEGEND & NOTES BOX (BOTTOM CENTER) -->
+  <!-- LEGEND BOX -->
   <g filter="url(#shadow)">
     <rect x="490" y="688" width="410" height="66" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
     <text x="506" y="708" fill="#0f172a" font-size="11.5" font-weight="700">WIRE COLOR LEGEND</text>
@@ -327,8 +323,8 @@
     <line x1="734" y1="723" x2="760" y2="723" stroke="#2563eb" stroke-width="3"/><text x="766" y="727" fill="#334155" font-size="10.5">SDA</text>
     <line x1="810" y1="723" x2="836" y2="723" stroke="#7c3aed" stroke-width="3"/><text x="842" y="727" fill="#334155" font-size="10.5">SCL</text>
 
-    <line x1="506" y1="742" x2="532" y2="742" stroke="#16a34a" stroke-width="3"/><text x="538" y="746" fill="#334155" font-size="10.5">UART (Serial1)</text>
-    <line x1="636" y1="742" x2="662" y2="742" stroke="#0d9488" stroke-width="3"/><text x="668" y="746" fill="#334155" font-size="10.5">Stepper GPIO</text>
-    <line x1="758" y1="742" x2="784" y2="742" stroke="#d97706" stroke-width="3"/><text x="790" y="746" fill="#334155" font-size="10.5">Hall Sensor</text>
+    <line x1="506" y1="742" x2="532" y2="742" stroke="#16a34a" stroke-width="3"/><text x="538" y="746" fill="#334155" font-size="10.5">Audio (DAC A0)</text>
+    <line x1="646" y1="742" x2="672" y2="742" stroke="#0d9488" stroke-width="3"/><text x="678" y="746" fill="#334155" font-size="10.5">Stepper GPIO</text>
+    <line x1="766" y1="742" x2="792" y2="742" stroke="#d97706" stroke-width="3"/><text x="798" y="746" fill="#334155" font-size="10.5">Hall Sensor</text>
   </g>
 </svg>

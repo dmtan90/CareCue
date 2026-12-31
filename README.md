@@ -10,11 +10,12 @@ A standalone, empathetic **28-dose weekly medication companion** powered by the 
   - Final submission: **Jun 27, 2027 at 11:59 PM PDT** (Jun 28, 2027 at 13:59 ICT)
 
 ## Core Design Highlights
+- **Dual-MCU on 1 board (`Arduino UNO R4 WiFi`):** **`ESP32-S3-MINI-1-N8`** (8 MB Flash, LittleFS) acts as the host/web/storage/OTA brain, while **`Renesas RA4M1`** handles real-time motion, sensors, LED matrix, 12-bit DAC audio, and offline fail-safe scheduling
 - **28 weekly doses** (Morning, Noon, Afternoon, Evening × 7 days) in a **29-slot 2D laser-cut carousel** (28 dose slots + 1 sealed `Home` slot, no 3D printer required)
-- **Caregiver Web UI** hosted on the onboard ESP32-S3 to configure exact per-slot times and view intake logs
+- **Caregiver Web UI & Voice Upload:** configure exact per-slot times, view intake logs, and record family voice reminders directly from a browser (**no DFPlayer Mini or SD card needed!**)
 - **Zero-effort senior UX:** pick up the dispensed medication — no buttons, menus, or smartphone needed
-- **Emotion in Motion:** built-in **12×8 LED matrix** expressions + **DFPlayer Mini** pre-recorded family voice reminders + smooth stepper easing
-- **Offline-first & remote peace of mind:** DS3231 RTC backup + Telegram caregiver alerts on missed doses
+- **Emotion in Motion:** built-in **12×8 LED matrix** expressions + **`DAC (A0)` → `PAM8403` audio amp** family voice reminders + smooth stepper easing
+- **Offline-first & remote OTA:** DS3231 RTC backup + Telegram caregiver alerts + dual-chip remote OTA updates
 - **Optional wearable layer:** integrates with an existing long-battery smartband (e.g., **Xiaomi Smart Band 9 Pro**, 15–21 days battery) via a stationary home notification bridge
 
 ## Repository Files

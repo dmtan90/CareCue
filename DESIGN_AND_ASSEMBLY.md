@@ -20,7 +20,7 @@ Toàn bộ phần vỏ và đĩa chia thuốc dùng vật liệu tấm phẳng *
    ├──────────────────┬────────────────────────────┤
    │  Hộp điện tử     │  Mặt trước nghiêng ~70°:   │ ← Tầng 1: Hộp đế MDF/mica (230×260×55 mm)
    │  28BYJ-48 ở tâm  │  • LED Matrix 12×8 (mặt)   │   Chứa stepper, ULN2003, RTC, nguồn 5V 2A,
-   │  Máng trượt 35°  │  • Lưới loa 3W (DFPlayer)  │   và khay lấy thuốc có cảm biến VL53L0X/IR
+   │  Máng trượt 35°  │  • Lưới loa 3W (PAM8403)   │   và khay lấy thuốc có cảm biến VL53L0X/IR
    └──────────────────┴────────────────────────────┘
 ```
 
@@ -58,29 +58,30 @@ Toàn bộ phần vỏ và đĩa chia thuốc dùng vật liệu tấm phẳng *
 |---|---|---|---|
 | **ULN2003 (28BYJ-48)** | `IN1 / IN2 / IN3 / IN4` | `D8 / D9 / D10 / D11` | Điều khiển 4 pha stepper (half-step êm). |
 | | `VCC / GND` | **Nguồn 5V ngoài** / `GND` | **Không** lấy 5V stepper từ chân Arduino để tránh reset MCU. |
-| **Hall Sensor (Home)** | `OUT` | `D2` | `INPUT_PULLUP`, hỗ trợ interrupt. |
+| **Hall Sensor (A3144)** | `OUT` | `D2` | `INPUT_PULLUP`, hỗ trợ interrupt. |
 | | `VCC / GND` | `5V` / `GND` | |
-| **DFPlayer Mini** | `TX` | `D0 (RX1)` | Dùng `Serial1` riêng (USB vẫn dùng để debug!). |
-| | `RX` | `D1 (TX1)` qua **điện trở 1 kΩ** | Giảm nhiễu rè và bảo vệ chân RX 3.3V của DFPlayer. |
-| | `SPK_1 / SPK_2` | Loa mini `3W 4Ω` | Gắn vào mặt trước hộp. |
-| | `VCC / GND` | **Nguồn 5V ngoài** / `GND` | Thêm tụ **470 µF** song song `VCC-GND` sát DFPlayer. |
+| **PAM8403 Audio Amp** | `IN_L` | **`A0 (DAC)`** qua **tụ `1 µF`** | Audio stream từ **ESP32-S3 (8 MB Flash LittleFS)** qua UART nội bộ. |
+| | `L+ / L−` | Loa mini `3W 4Ω` | Gắn vào mặt trước hộp. |
+| | `VCC / GND` | **Nguồn 5V ngoài** / `GND` | Thêm tụ **470 µF** song song `VCC-GND` sát PAM8403. |
 | **DS3231 RTC** | `SDA / SCL` | `SDA (A4) / SCL (A5)` | Địa chỉ I²C `0x68` (giữ giờ offline khi mất Wi-Fi). |
 | | `VCC / GND` | `5V` (hoặc `3.3V`) / `GND` | Có pin đồng xu CR2032. |
 | **VL53L0X (ToF)** | `SDA / SCL` | `SDA (A4) / SCL (A5)` | Chung bus I²C với DS3231 (`0x29` — không trùng địa chỉ). |
 | | `VCC / GND` | `3.3V` / `GND` | *(Nếu dùng cảm biến IR rẻ tiền thì nối `OUT → D3`)* |
 | **LED Matrix 12×8** | Tích hợp sẵn trên board | Nội bộ (`Arduino_LED_Matrix.h`) | Không tốn dây nối ngoài! |
 
+*(Ghi chú: Đã **bỏ DFPlayer Mini và thẻ microSD rời** — toàn bộ file giọng nói nén được lưu trực tiếp trên **8 MB Flash (LittleFS)** của `ESP32-S3-MINI-1-N8` tích hợp sẵn trên UNO R4 WiFi, và chân `D0/D1` hoàn toàn rảnh.)*
+
 ### Sơ đồ khối nguồn (Rất quan trọng để chạy ổn định)
 
 ```text
 Adapter 5V 2A
-  ├──► USB-C / 5V Rail ──► Arduino UNO R4 WiFi (RA4M1 + ESP32-S3)
+  ├──► USB-C / 5V Rail ──► Arduino UNO R4 WiFi (ESP32-S3 + RA4M1)
   ├──► 5V Rail ──────────► ULN2003 (28BYJ-48 stepper)
-  ├──► 5V Rail + tụ 470µF ► DFPlayer Mini (loa 3W)
+  ├──► 5V Rail + tụ 470µF ► PAM8403 Audio Amp (loa 3W)
   └──► GND chung (bắt buộc nối tất cả GND lại với nhau!)
 ```
 
-> **Lưu ý an toàn điện:** Nếu cấp nguồn cho **Arduino UNO R4 WiFi** qua cổng **USB-C** để tiện nạp code khi test, vẫn phải nối **chung `GND`** giữa adapter 5V (cấp cho stepper/DFPlayer) và `GND` của Arduino.
+> **Lưu ý an toàn điện:** Nếu cấp nguồn cho **Arduino UNO R4 WiFi** qua cổng **USB-C** để tiện nạp code khi test, vẫn phải nối **chung `GND`** giữa adapter 5V (cấp cho stepper/PAM8403) và `GND` của Arduino.
 
 ---
 
@@ -90,7 +91,7 @@ Adapter 5V 2A
    * Gắn **Arduino UNO R4 WiFi** lên mặt nghiêng phía trước bằng **4 trụ đồng M3 (cao 10 mm)**, khoét ô chữ nhật phía trước khớp đúng vùng **LED matrix 12×8** (che bằng mica khói/mờ mỏng giúp ánh sáng LED dịu và đẹp hơn).
    * Gắn **loa 3W** ngay cạnh lỗ khoét lưới âm thanh.
 2. **Bước 2 — Lắp cụm điện tử trong Tầng 1:**
-   * Bắt cố định **ULN2003**, **DS3231 RTC**, **DFPlayer Mini**, và **protoboard phân phối nguồn 5V/GND** lên đáy hộp.
+   * Bắt cố định **ULN2003**, **DS3231 RTC**, **PAM8403 Audio Amp**, và **protoboard phân phối nguồn 5V/GND** lên đáy hộp.
    * Bắt **động cơ bước 28BYJ-48** đúng tâm mặt dưới Tầng 2 (sàn cố định) sao cho trục thò thẳng lên trên.
 3. **Bước 3 — Lắp máng trượt & cảm biến lấy thuốc:**
    * Ghép máng trượt mica góc nghiêng `35°–40°` dẫn từ lỗ xả của Tầng 2 thẳng xuống khay hứng thuốc phía trước.
@@ -101,6 +102,6 @@ Adapter 5V 2A
    * Dán nhãn rõ **1–28** (`T2` → `CN`, mỗi ngày 4 ký hiệu: **Sáng / Trưa / Chiều / Tối**).
 5. **Bước 5 — Cắm dây, kiểm tra trước khi đóng nắp:**
    * Cắm dây theo bảng chân ở mục 2, buộc gọn bằng dây rút để không cọ vào trục xoay.
-   * Chạy sketch test lần lượt: *(1) Quét I²C thấy `0x68` và `0x29` → (2) Homing & xoay đủ 29 bước không kẹt → (3) Thử rơi thuốc giả (đậu/kẹo) qua lỗ xả → (4) Phát audio DFPlayer → (5) Kiểm tra LED Matrix + Web UI ESP32-S3*.
+   * Chạy sketch test lần lượt: *(1) Quét I²C thấy `0x68` và `0x29` → (2) Homing & xoay đủ 29 bước không kẹt → (3) Thử rơi thuốc giả (đậu/kẹo) qua lỗ xả → (4) Phát audio qua `DAC A0` + `PAM8403` → (5) Kiểm tra LED Matrix + Web UI & ghi âm trên ESP32-S3*.
 6. **Bước 6 — Đóng nắp mica trong suốt (Tầng 4):**
    * Lắp nắp bản lề + chốt giữ đơn giản (tránh người lẫn trí tự mở nhầm nhiều ô).

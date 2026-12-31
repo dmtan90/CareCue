@@ -33,7 +33,8 @@ Ensure the user is logged into Hackster.io, then update and click **`Save change
 
 2. **Things / BOM (`#things`):**
    - Confirm **`Arduino UNO R4 WiFi`** is listed **first** under *Hardware components*.
-   - Add/verify the complete Hardware, Software, and Hand Tools lists from Section 2 of [`HACKSTER_DRAFT_PROJECT.md`](./HACKSTER_DRAFT_PROJECT.md) (including `1 kΩ resistor`, `470 µF capacitor`, `VL53L0X ToF`, `DS3231 RTC`, `Hall A3144`, `DFPlayer Mini`, `28BYJ-48 + ULN2003`, `5V 2A PSU`, laser-cut acrylic/MDF, and optional `Xiaomi Smart Band 9 Pro`).
+   - **Remove** `DFPlayer Mini` and `MicroSD Card` if still present from the previous draft!
+   - Add/verify the complete Hardware, Software, and Hand Tools lists from Section 2 of [`HACKSTER_DRAFT_PROJECT.md`](./HACKSTER_DRAFT_PROJECT.md) (including **`PAM8403 3W Class-D Audio Amplifier`**, **`1 µF capacitor`**, **`470 µF capacitor`**, `VL53L0X ToF`, `DS3231 RTC`, `Hall A3144`, `28BYJ-48 + ULN2003`, `5V 2A PSU`, laser-cut acrylic/MDF, and optional `Xiaomi Smart Band 9 Pro`).
 
 3. **Attachments & Code (`#attachments`):**
    - **Schematics and circuit diagrams:** Upload **`assets/carecue_schematic.png`** *(and optionally `assets/carecue_schematic.svg`)*.

@@ -45,9 +45,9 @@ CareCue focuses on **calm, privacy-first emotional intelligence** tailored to se
 - **Compute:** A lightweight **emotional state machine** running locally on the Renesas RA4M1 transitions across states (`IDLE → WARM_GREETING → GENTLE_WORRY → REASSURING_ESCALATION → CELEBRATING → CAREGIVER_ALERT`) based on response latency and missed-dose history.
 - **React & Respond:**
   - **Built-in 12×8 LED Matrix:** Displays soft, expressive pixel faces (waking blink, warm smile, worried brow, celebratory heart) so the user feels greeted by a friendly companion rather than a machine.
-  - **Familiar Family Voice (DFPlayer Mini):** Plays pre-recorded voice messages from children or grandchildren (e.g., *"Dad, it's time for your afternoon medicine"* and *"Thank you, Dad!"*). Hearing a loved one's voice reduces agitation and improves adherence far better than alarms.
+  - **Familiar Family Voice (`ESP32-S3 LittleFS → RA4M1 DAC A0 → PAM8403`):** Plays pre-recorded voice messages uploaded directly from the caregiver's browser (e.g., *"Dad, it's time for your afternoon medicine"* and *"Thank you, Dad!"*) stored in the onboard ESP32-S3's **8 MB Flash** — no SD card removal required. Hearing a loved one's voice reduces agitation and improves adherence far better than alarms.
   - **Adaptive Tone:** If ignored, CareCue shifts from a cheerful greeting to a gentle, worried expression and softer repeat reminder before escalating to caregivers—never punishing or scolding.
-- **Voice / LLMs / VLMs:** The core build runs 100% offline/locally on the RA4M1 using pre-recorded voice clips for reliability, privacy, and zero latency. I intentionally avoid mandatory cloud LLMs or cameras so the device keeps working safely even if Wi-Fi drops and remains easy for any maker to reproduce.
+- **Voice / LLMs / VLMs:** The core build runs 100% offline/locally on the board using caregiver-recorded voice clips for reliability, privacy, and zero latency. I intentionally avoid mandatory cloud LLMs or cameras so the device keeps working safely even if Wi-Fi drops and remains easy for any maker to reproduce.
 
 ---
 
@@ -63,38 +63,33 @@ CareCue uses **purposeful, reassuring physical motion** to directly help with a 
 ## 6. How does your solution work? What are the main features? Please specify how you will use the Arduino UNO R4 WiFi in your solution.
 
 **Workflow:**
-1. Once a week, a family member opens the transparent top lid, pre-loads **28 compartments** (Morning / Noon / Afternoon / Evening × 7 days), and uses the **CareCue Web App** (on any phone or PC browser) to set the **exact time, label, and active status for each slot**.
+1. Once a week, a family member opens the transparent top lid, pre-loads **28 compartments** (Morning / Noon / Afternoon / Evening × 7 days), and uses the **CareCue Web App** (on any phone or PC browser) to set the **exact time, label, active status, and voice prompt** for each slot (audio saved to onboard **8 MB Flash LittleFS**).
 2. At each scheduled slot time (kept accurate offline by a **DS3231 RTC** and synced via **NTP**), CareCue smoothly rotates the carousel to open only that slot.
-3. Simultaneously, the **12×8 LED matrix** displays a warm face, the **DFPlayer Mini** plays a family voice prompt matching the time of day, and (optionally) a local webhook triggers wrist vibration on the senior's **Mi Band 9 Pro**.
+3. Simultaneously, the **12×8 LED matrix** displays a warm face, the **ESP32-S3** streams the matching family voice clip to the **RA4M1 `DAC (A0)` → `PAM8403` amp**, and (optionally) a local webhook triggers wrist vibration on the senior's **Mi Band 9 Pro**.
 4. The senior performs **only one action**: picking up the medication. An **IR / VL53L0X ToF sensor** in the pickup tray automatically detects removal, stops reminders, triggers a happy smile/heart animation and thank-you voice clip, logs the timestamp, and returns the carousel to its safe `Home` position.
 5. If uncollected after 15–30 minutes, CareCue gently escalates its reminder and sends a **Telegram alert** to remote caregivers.
 
 **Main Features:**
+- **Dual-MCU single-board architecture** (`ESP32-S3` host/web/storage/OTA + `RA4M1` real-time motion/IO/DAC)
 - **28-dose weekly safe dispensing** (4 doses/day: Morning, Noon, Afternoon, Evening × 7 days) preventing double-dosing
-- **Mobile-friendly Caregiver Web App** for exact per-slot time scheduling, skipping slots, and viewing taken/missed history
+- **Mobile-friendly Caregiver Web App** for exact per-slot time scheduling, **in-browser voice recording**, skipping slots, and viewing taken/missed history
 - **Zero-effort pickup detection** (no buttons, menus, or phone needed for the senior)
-- **Family voice reminders** + expressive 12×8 LED matrix faces
-- **Offline-first reliability** (DS3231 RTC backup) + Wi-Fi caregiver alerts (Telegram)
-- **Accessible 2D laser-cut enclosure** (no 3D printer required)
+- **Offline-first reliability** (DS3231 RTC backup) + **dual-chip remote OTA** + Wi-Fi caregiver alerts (Telegram)
+- **Accessible 2D laser-cut enclosure** (no 3D printer, no DFPlayer, no microSD card required)
 - **Optional commercial smartband vibration bridge** (tested with Mi Band 9 Pro)
 
 **How Arduino UNO R4 WiFi is used:**
-- **Renesas RA4M1 (32-bit Arm Cortex-M4, 48 MHz):** Runs real-time scheduling across all 28 slots, smooth stepper easing/homing logic, sensor debouncing, audio triggers, and the emotional state machine.
+- **Onboard ESP32-S3-MINI-1-N8 (Host / Network / Storage / OTA):** Hosts the responsive **caregiver web UI**, stores recorded voice reminders directly in **8 MB Quad SPI Flash (LittleFS)**, syncs NTP time, dispatches missed-dose **Telegram** alerts, triggers the optional local webhook for wearable wrist vibration, and manages **remote OTA** for both itself and the RA4M1.
+- **Renesas RA4M1 (32-bit Arm Cortex-M4, 48 MHz):** Runs real-time fail-safe scheduling, smooth stepper easing/homing logic, sensor debouncing, **12-bit `DAC (A0)` audio playback** (via `PAM8403` amp), and the emotional state machine—continuing to dispense safely even if Wi-Fi drops.
 - **Built-in 12×8 LED Matrix:** Renders CareCue's expressive face animations directly on the board—eliminating the cost and wiring of an external screen.
-- **Onboard ESP32-S3 (Wi-Fi):** Hosts the lightweight responsive **caregiver web UI** for configuring per-slot times and viewing status, syncs NTP time, dispatches missed-dose **Telegram** alerts, and triggers the optional local webhook for wearable wrist vibration.
-- **I²C, UART & GPIO:** Interfaces cleanly with the **DS3231 RTC** (I²C), **VL53L0X ToF / IR sensor**, **DFPlayer Mini** (UART audio), **ULN2003 stepper driver** (GPIO), and **homing sensor**.
+- **I²C & GPIO:** Interfaces cleanly with the **DS3231 RTC** (I²C `0x68`), **VL53L0X ToF** (I²C `0x29`), **ULN2003 stepper driver** (`D8–D11`), and **Hall homing sensor** (`D2`).
 
 ---
 
 ## 7. Link to the Hackster project you have started *(with BOM including Arduino UNO R4 WiFi)*
 
-> [!WARNING]
-> **Action Required (Fill in your URL):**
-> Go to Hackster.io → click **"Create Project"** → save a draft with at least:
-> - Title: `CareCue: A Compassionate, Zero-Effort Medication Companion for Seniors with Memory Loss`
-> - Short description (copy from section 2 above)
-> - **Things / BOM** starting with **Arduino UNO R4 WiFi** (plus 28BYJ-48 stepper, ULN2003, DS3231 RTC, VL53L0X/IR sensor, DFPlayer Mini, speaker, Hall sensor, laser-cut 29-slot acrylic/MDF carousel, 5V 2A PSU).
-> - Then paste that **Hackster project URL** (`https://www.hackster.io/...`) into this field!
+> **Project URL:** `https://www.hackster.io/projects/a0cd3e`
+> - **Things / BOM** starting with **Arduino UNO R4 WiFi** (plus 28BYJ-48 stepper, ULN2003, DS3231 RTC, VL53L0X/IR sensor, **PAM8403 audio amp**, 1 µF & 470 µF capacitors, 3W speaker, Hall sensor, laser-cut 29-slot acrylic/MDF carousel, 5V 2A PSU).
 
 ---
 
