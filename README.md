@@ -22,6 +22,7 @@ A standalone, empathetic **28-dose weekly medication companion** powered by the 
 - [`HACKSTER_DRAFT_PROJECT.md`](./HACKSTER_DRAFT_PROJECT.md) — Copy-paste starter content (Basics, BOM, Story) for Hackster.io's *Create Project* page.
 - [`DESIGN_AND_ASSEMBLY.md`](./DESIGN_AND_ASSEMBLY.md) — 4-layer laser-cut acrylic/MDF mechanical design, Arduino UNO R4 WiFi wiring pinout, and step-by-step assembly guide.
 - [`SCHEMATICS.md`](./SCHEMATICS.md) — Electrical schematic diagram, complete netlist, and 5V 2A power budget.
+- [`cad/`](./cad/) — 1:1 mm laser-cut CAD files ([`carecue_laser_cut.dxf`](./cad/carecue_laser_cut.dxf), [`.svg`](./cad/carecue_laser_cut.svg), [`carecue_cad_preview.png`](./cad/carecue_cad_preview.png)).
 - [`LOCAL_SESSION_TASK.md`](./LOCAL_SESSION_TASK.md) — Step-by-step handoff instructions for a local browser session to create the Hackster draft and complete the hardware application.
 - [`assets/carecue_cover.jpg`](./assets/carecue_cover.jpg) — Concept cover image for the Hackster.io project page.
 - [`assets/carecue_schematic.png`](./assets/carecue_schematic.png) / [`.svg`](./assets/carecue_schematic.svg) — Electrical schematic diagram.

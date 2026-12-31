@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="1030" viewBox="0 0 760 515">
+<defs><pattern id="bgrid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="#dbeafe" stroke-width="0.3"/></pattern></defs><rect width="760" height="515" fill="#f8fafc"/><rect width="760" height="515" fill="url(#bgrid)"/><rect x="6" y="6" width="748" height="503" rx="4" fill="none" stroke="#1e293b" stroke-width="0.8"/><rect x="6" y="6" width="748" height="28" rx="3" fill="#0f172a"/><text x="18" y="21" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff">CareCue — 2D Laser-Cut CAD Sheet (3 mm Acrylic / MDF • 1:1 mm Scale)</text><text x="18" y="30" font-family="Inter, Arial, sans-serif" font-size="5.5" fill="#94a3b8">29-Slot Carousel (28 Doses: Morning/Noon/Afternoon/Evening × 7 Days + 1 Sealed HOME Slot)  •  No 3D Printer Required  •  Red = Cut Lines</text><circle cx="135.00" cy="160.00" r="110.00" fill="#e2e8f0" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="147.11,262.29 145.77,262.44 144.42,262.57 143.08,262.68 141.74,262.78 140.39,262.86 139.04,262.92 137.70,262.96 136.35,262.99 135.00,263.00 133.65,262.99 132.30,262.96 130.96,262.92 129.61,262.86 128.26,262.78 126.92,262.68 125.58,262.57 124.23,262.44 122.89,262.29 128.30,216.60 129.04,216.69 129.78,216.76 130.53,216.82 131.27,216.88 132.02,216.92 132.76,216.96 133.51,216.98 134.25,217.00 135.00,217.00 135.75,217.00 136.49,216.98 137.24,216.96 137.98,216.92 138.73,216.88 139.47,216.82 140.22,216.76 140.96,216.69 141.70,216.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="135.00" cy="160.00" r="5.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="117.50" cy="160.00" r="2.10" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="152.50" cy="160.00" r="2.10" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="205.71" cy="230.71" r="1.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="64.29" cy="230.71" r="1.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="64.29" cy="89.29" r="1.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="205.71" cy="89.29" r="1.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="135.00" cy="80.00" r="2.60" fill="#fef3c7" stroke="#0284c7" stroke-width="0.7"/>
+<text x="135.00" y="284.00" font-family="Inter, Arial, sans-serif" font-size="6.0" font-weight="600" fill="#0f172a" text-anchor="middle">1. FIXED DROP PLATE (Ø220 mm, 3 mm)</text>
+<text x="135.00" y="292.00" font-family="Inter, Arial, sans-serif" font-size="4.6" font-weight="600" fill="#0f172a" text-anchor="middle">Single drop chute (13.5°) + 28BYJ-48 mount + Hall HOME</text>
+<circle cx="390.00" cy="160.00" r="109.00" fill="#cffafe" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="390.00" cy="160.00" r="51.00" fill="#f8fafc" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="390.00" cy="160.00" r="22.00" fill="#bae6fd" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="390.00" cy="160.00" r="2.70" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="441.90,158.50 445.10,158.50 445.10,161.50 441.90,161.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="494.90,158.50 498.10,158.50 498.10,161.50 494.90,161.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="441.01,169.69 444.13,170.38 443.49,173.31 440.36,172.62" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="492.77,181.09 495.90,181.77 495.25,184.70 492.13,184.02" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="437.73,180.43 440.64,181.77 439.38,184.50 436.47,183.15" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="485.83,202.69 488.74,204.03 487.48,206.75 484.57,205.41" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="432.22,190.21 434.77,192.15 432.96,194.54 430.41,192.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="474.42,222.29 476.97,224.23 475.15,226.61 472.60,224.68" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="424.74,198.59 426.81,201.02 424.53,202.97 422.46,200.53" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="459.05,238.98 461.13,241.42 458.84,243.36 456.77,240.92" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="415.64,205.15 417.13,207.98 414.48,209.38 412.99,206.56" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="440.46,251.98 441.96,254.81 439.31,256.21 437.81,253.38" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="405.33,209.61 406.19,212.69 403.30,213.49 402.44,210.41" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="419.51,260.68 420.37,263.76 417.47,264.56 416.62,261.48" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="394.31,211.74 394.48,214.94 391.49,215.10 391.31,211.91" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="397.18,264.66 397.35,267.86 394.35,268.02 394.18,264.83" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="383.08,211.46 382.57,214.62 379.61,214.13 380.12,210.97" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="374.51,263.76 373.99,266.92 371.03,266.43 371.55,263.28" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="372.18,208.77 371.00,211.74 368.21,210.63 369.40,207.66" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="352.57,258.00 351.38,260.98 348.59,259.87 349.78,256.89" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="362.12,203.80 360.32,206.45 357.84,204.76 359.63,202.12" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="332.37,247.67 330.58,250.31 328.09,248.63 329.89,245.98" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="353.35,196.78 351.03,198.98 348.97,196.80 351.29,194.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="314.87,233.23 312.55,235.43 310.49,233.25 312.81,231.05" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="346.30,188.04 343.56,189.69 342.01,187.12 344.76,185.47" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="300.89,215.37 298.15,217.02 296.60,214.45 299.34,212.80" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="341.30,177.99 338.26,179.01 337.31,176.17 340.34,175.15" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="291.07,194.92 288.04,195.94 287.08,193.10 290.11,192.07" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="338.57,167.10 335.39,167.45 335.06,164.47 338.24,164.12" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="285.88,172.83 282.70,173.18 282.37,170.20 285.55,169.85" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="338.24,155.88 335.06,155.53 335.39,152.55 338.57,152.90" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="285.55,150.15 282.37,149.80 282.70,146.82 285.88,147.17" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="340.34,144.85 337.31,143.83 338.26,140.99 341.30,142.01" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="290.11,127.93 287.08,126.90 288.04,124.06 291.07,125.08" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="344.76,134.53 342.01,132.88 343.56,130.31 346.30,131.96" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="299.34,107.20 296.60,105.55 298.15,102.98 300.89,104.63" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="351.29,125.40 348.97,123.20 351.03,121.02 353.35,123.22" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="312.81,88.95 310.49,86.75 312.55,84.57 314.87,86.77" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="359.63,117.88 357.84,115.24 360.32,113.55 362.12,116.20" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="329.89,74.02 328.09,71.37 330.58,69.69 332.37,72.33" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="369.40,112.34 368.21,109.37 371.00,108.26 372.18,111.23" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="349.78,63.11 348.59,60.13 351.38,59.02 352.57,62.00" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="380.12,109.03 379.61,105.87 382.57,105.38 383.08,108.54" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="371.55,56.72 371.03,53.57 373.99,53.08 374.51,56.24" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="391.31,108.09 391.49,104.90 394.48,105.06 394.31,108.26" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="394.18,55.17 394.35,51.98 397.35,52.14 397.18,55.34" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="402.44,109.59 403.30,106.51 406.19,107.31 405.33,110.39" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="416.62,58.52 417.47,55.44 420.37,56.24 419.51,59.32" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="412.99,113.44 414.48,110.62 417.13,112.02 415.64,114.85" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="437.81,66.62 439.31,63.79 441.96,65.19 440.46,68.02" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="422.46,119.47 424.53,117.03 426.81,118.98 424.74,121.41" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="456.77,79.08 458.84,76.64 461.13,78.58 459.05,81.02" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="430.41,127.40 432.96,125.46 434.77,127.85 432.22,129.79" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="472.60,95.32 475.15,93.39 476.97,95.77 474.42,97.71" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="436.47,136.85 439.38,135.50 440.64,138.23 437.73,139.57" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="484.57,114.59 487.48,113.25 488.74,115.97 485.83,117.31" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="440.36,147.38 443.49,146.69 444.13,149.62 441.01,150.31" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="492.13,135.98 495.25,135.30 495.90,138.23 492.77,138.91" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<line x1="412.00" y1="160.00" x2="441.00" y2="160.00" stroke="#0284c7" stroke-width="0.5"/>
+<line x1="390.00" y1="182.00" x2="390.00" y2="211.00" stroke="#0284c7" stroke-width="0.5"/>
+<line x1="368.00" y1="160.00" x2="339.00" y2="160.00" stroke="#0284c7" stroke-width="0.5"/>
+<line x1="390.00" y1="138.00" x2="390.00" y2="109.00" stroke="#0284c7" stroke-width="0.5"/>
+<text x="390.00" y="283.00" font-family="Inter, Arial, sans-serif" font-size="6.0" font-weight="600" fill="#0f172a" text-anchor="middle">2. CAROUSEL RING (×2 pcs, 29 slots)</text>
+<text x="390.00" y="291.00" font-family="Inter, Arial, sans-serif" font-size="4.6" font-weight="600" fill="#0f172a" text-anchor="middle">28 dose slots (12.41° each) + 1 sealed HOME slot • No bottom</text>
+<circle cx="630.00" cy="160.00" r="110.00" fill="#e0f2fe" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="630.00" cy="258.00" r="4.00" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="598.00" cy="58.00" r="1.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="614.00" cy="58.00" r="1.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="646.00" cy="58.00" r="1.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="662.00" cy="58.00" r="1.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<text x="630.00" y="284.00" font-family="Inter, Arial, sans-serif" font-size="6.0" font-weight="600" fill="#0f172a" text-anchor="middle">3. CLEAR ACRYLIC LID (Ø220 mm, 3 mm)</text>
+<text x="630.00" y="292.00" font-family="Inter, Arial, sans-serif" font-size="4.6" font-weight="600" fill="#0f172a" text-anchor="middle">Hinged top for weekly 28-dose refill</text>
+<rect x="32.00" y="325.00" width="230.00" height="92.00" rx="3.00" fill="#fef3c7" stroke="#dc2626" stroke-width="0.7"/>
+<rect x="138.00" y="347.00" width="42.00" height="30.00" rx="0.00" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="128.00" cy="341.00" r="1.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="190.00" cy="341.00" r="1.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="128.00" cy="383.00" r="1.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="190.00" cy="383.00" r="1.60" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="210.00" cy="363.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="216.00" cy="357.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="216.00" cy="363.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="216.00" cy="369.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="222.00" cy="351.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="222.00" cy="357.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="222.00" cy="363.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="222.00" cy="369.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="222.00" cy="375.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="228.00" cy="357.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="228.00" cy="363.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="228.00" cy="369.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<circle cx="234.00" cy="363.00" r="1.50" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<text x="84.00" y="365.00" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#92400e" text-anchor="middle">CareCue</text>
+<rect x="54.00" y="387.00" width="186.00" height="22.00" rx="0.00" fill="#ffffff" stroke="#dc2626" stroke-width="0.7"/>
+<text x="147.00" y="431.00" font-family="Inter, Arial, sans-serif" font-size="6.0" font-weight="600" fill="#0f172a" text-anchor="middle">4. FRONT BEZEL PANEL (230×92 mm)</text>
+<text x="147.00" y="439.00" font-family="Inter, Arial, sans-serif" font-size="4.6" font-weight="600" fill="#0f172a" text-anchor="middle">UNO R4 WiFi 12×8 LED window • Speaker grille • Pickup tray</text>
+<polygon points="293.00,325.00 337.00,325.00 337.00,331.00 340.00,331.00 340.00,344.00 337.00,344.00 337.00,350.00 293.00,350.00 293.00,344.00 290.00,344.00 290.00,331.00 293.00,331.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="349.50,325.00 393.50,325.00 393.50,331.00 396.50,331.00 396.50,344.00 393.50,344.00 393.50,350.00 349.50,350.00 349.50,344.00 346.50,344.00 346.50,331.00 349.50,331.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="406.00,325.00 450.00,325.00 450.00,331.00 453.00,331.00 453.00,344.00 450.00,344.00 450.00,350.00 406.00,350.00 406.00,344.00 403.00,344.00 403.00,331.00 406.00,331.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="462.50,325.00 506.50,325.00 506.50,331.00 509.50,331.00 509.50,344.00 506.50,344.00 506.50,350.00 462.50,350.00 462.50,344.00 459.50,344.00 459.50,331.00 462.50,331.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="519.00,325.00 563.00,325.00 563.00,331.00 566.00,331.00 566.00,344.00 563.00,344.00 563.00,350.00 519.00,350.00 519.00,344.00 516.00,344.00 516.00,331.00 519.00,331.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="575.50,325.00 619.50,325.00 619.50,331.00 622.50,331.00 622.50,344.00 619.50,344.00 619.50,350.00 575.50,350.00 575.50,344.00 572.50,344.00 572.50,331.00 575.50,331.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="632.00,325.00 676.00,325.00 676.00,331.00 679.00,331.00 679.00,344.00 676.00,344.00 676.00,350.00 632.00,350.00 632.00,344.00 629.00,344.00 629.00,331.00 632.00,331.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="688.50,325.00 732.50,325.00 732.50,331.00 735.50,331.00 735.50,344.00 732.50,344.00 732.50,350.00 688.50,350.00 688.50,344.00 685.50,344.00 685.50,331.00 688.50,331.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="293.00,356.00 337.00,356.00 337.00,362.00 340.00,362.00 340.00,375.00 337.00,375.00 337.00,381.00 293.00,381.00 293.00,375.00 290.00,375.00 290.00,362.00 293.00,362.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="349.50,356.00 393.50,356.00 393.50,362.00 396.50,362.00 396.50,375.00 393.50,375.00 393.50,381.00 349.50,381.00 349.50,375.00 346.50,375.00 346.50,362.00 349.50,362.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="406.00,356.00 450.00,356.00 450.00,362.00 453.00,362.00 453.00,375.00 450.00,375.00 450.00,381.00 406.00,381.00 406.00,375.00 403.00,375.00 403.00,362.00 406.00,362.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="462.50,356.00 506.50,356.00 506.50,362.00 509.50,362.00 509.50,375.00 506.50,375.00 506.50,381.00 462.50,381.00 462.50,375.00 459.50,375.00 459.50,362.00 462.50,362.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="519.00,356.00 563.00,356.00 563.00,362.00 566.00,362.00 566.00,375.00 563.00,375.00 563.00,381.00 519.00,381.00 519.00,375.00 516.00,375.00 516.00,362.00 519.00,362.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="575.50,356.00 619.50,356.00 619.50,362.00 622.50,362.00 622.50,375.00 619.50,375.00 619.50,381.00 575.50,381.00 575.50,375.00 572.50,375.00 572.50,362.00 575.50,362.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="632.00,356.00 676.00,356.00 676.00,362.00 679.00,362.00 679.00,375.00 676.00,375.00 676.00,381.00 632.00,381.00 632.00,375.00 629.00,375.00 629.00,362.00 632.00,362.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="688.50,356.00 732.50,356.00 732.50,362.00 735.50,362.00 735.50,375.00 732.50,375.00 732.50,381.00 688.50,381.00 688.50,375.00 685.50,375.00 685.50,362.00 688.50,362.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="293.00,387.00 337.00,387.00 337.00,393.00 340.00,393.00 340.00,406.00 337.00,406.00 337.00,412.00 293.00,412.00 293.00,406.00 290.00,406.00 290.00,393.00 293.00,393.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="349.50,387.00 393.50,387.00 393.50,393.00 396.50,393.00 396.50,406.00 393.50,406.00 393.50,412.00 349.50,412.00 349.50,406.00 346.50,406.00 346.50,393.00 349.50,393.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="406.00,387.00 450.00,387.00 450.00,393.00 453.00,393.00 453.00,406.00 450.00,406.00 450.00,412.00 406.00,412.00 406.00,406.00 403.00,406.00 403.00,393.00 406.00,393.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="462.50,387.00 506.50,387.00 506.50,393.00 509.50,393.00 509.50,406.00 506.50,406.00 506.50,412.00 462.50,412.00 462.50,406.00 459.50,406.00 459.50,393.00 462.50,393.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="519.00,387.00 563.00,387.00 563.00,393.00 566.00,393.00 566.00,406.00 563.00,406.00 563.00,412.00 519.00,412.00 519.00,406.00 516.00,406.00 516.00,393.00 519.00,393.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="575.50,387.00 619.50,387.00 619.50,393.00 622.50,393.00 622.50,406.00 619.50,406.00 619.50,412.00 575.50,412.00 575.50,406.00 572.50,406.00 572.50,393.00 575.50,393.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="632.00,387.00 676.00,387.00 676.00,393.00 679.00,393.00 679.00,406.00 676.00,406.00 676.00,412.00 632.00,412.00 632.00,406.00 629.00,406.00 629.00,393.00 632.00,393.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="688.50,387.00 732.50,387.00 732.50,393.00 735.50,393.00 735.50,406.00 732.50,406.00 732.50,412.00 688.50,412.00 688.50,406.00 685.50,406.00 685.50,393.00 688.50,393.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="293.00,418.00 337.00,418.00 337.00,424.00 340.00,424.00 340.00,437.00 337.00,437.00 337.00,443.00 293.00,443.00 293.00,437.00 290.00,437.00 290.00,424.00 293.00,424.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="349.50,418.00 393.50,418.00 393.50,424.00 396.50,424.00 396.50,437.00 393.50,437.00 393.50,443.00 349.50,443.00 349.50,437.00 346.50,437.00 346.50,424.00 349.50,424.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="406.00,418.00 450.00,418.00 450.00,424.00 453.00,424.00 453.00,437.00 450.00,437.00 450.00,443.00 406.00,443.00 406.00,437.00 403.00,437.00 403.00,424.00 406.00,424.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="462.50,418.00 506.50,418.00 506.50,424.00 509.50,424.00 509.50,437.00 506.50,437.00 506.50,443.00 462.50,443.00 462.50,437.00 459.50,437.00 459.50,424.00 462.50,424.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<polygon points="519.00,418.00 563.00,418.00 563.00,424.00 566.00,424.00 566.00,437.00 563.00,437.00 563.00,443.00 519.00,443.00 519.00,437.00 516.00,437.00 516.00,424.00 519.00,424.00" fill="#fce7f3" stroke="#dc2626" stroke-width="0.7"/>
+<text x="512.00" y="459.00" font-family="Inter, Arial, sans-serif" font-size="6.0" font-weight="600" fill="#0f172a" text-anchor="middle">5. RADIAL DIVIDER FINS (×29 pcs, 50×25 mm, 3 mm thick)</text>
+<text x="512.00" y="467.00" font-family="Inter, Arial, sans-serif" font-size="4.6" font-weight="600" fill="#0f172a" text-anchor="middle">Slot-tab joints lock directly into Carousel Inner &amp; Outer Rings</text>
+<text x="18.00" y="501.00" font-family="Inter, Arial, sans-serif" font-size="5.0" font-weight="500" fill="#475569" text-anchor="start">Material: 3 mm Clear Acrylic (Lid, Carousel, Chute) + 3 mm MDF/Acrylic (Base, Bezel)  •  Fasteners: M3 brass standoffs &amp; screws  •  Kerf allowance: 0.1–0.15 mm</text>
+<text x="742.00" y="501.00" font-family="Inter, Arial, sans-serif" font-size="5.0" font-weight="700" fill="#0f172a" text-anchor="end">dmtan90/emotion • CareCue Rev 1.0</text>
+</svg>
